@@ -46,7 +46,7 @@ Hosted Link: https://clyora-app.vercel.app/
 
 Clone the repo  
 ```bash
-git clone https://github.com/tomarmegha/clyora-app
+git clone https://github.com/tomarmegha/vyrella.git
 npm install
 npm run dev
 ```
